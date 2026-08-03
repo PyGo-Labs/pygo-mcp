@@ -1,0 +1,25 @@
+{
+  "name": "pygo-mcp",
+  "description": "Model Context Protocol server for PyGo Framework",
+  "version": "0.1.0",
+  "mcpVersion": "1.0",
+  "runtime": "python",
+  "entryPoint": "src/main.py",
+  "homepage": "https://pygo.dev/mcp",
+  "env": {
+    "PYGO_REGISTRY_URL": "https://raw.githubusercontent.com/pygo-labs/pygo-registry/main/registry.json"
+  },
+  "permissions": ["read", "write"],
+  "tools": [
+    {"name": "pygo_status", "handler": "_pygo_status"},
+    {"name": "pygo_modules", "handler": "_pygo_modules"},
+    {"name": "pygo_generate", "handler": "_pygo_generate"},
+    {"name": "pygo_schema", "handler": "_pygo_schema"},
+    {"name": "pygo_help", "handler": "_pygo_help"}
+  ],
+  "prompts": [
+    {"name": "pygo_expert", "description": "PyGo expert assistant"},
+    {"name": "pygo_code_review", "description": "Code reviewer"},
+    {"name": "pygo_debug", "description": "Debug assistant"}
+  ]
+}

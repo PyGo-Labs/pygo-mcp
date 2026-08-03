@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>pygo-mcp — Model Context Protocol for PyGo</title>
+  <meta name="description" content="MCP server giving AI assistants awareness of PyGo framework — modules, types, code generation.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+  <!-- Hero -->
+  <header class="bg-gradient-to-br from-blue-900 to-blue-700 text-white py-16">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <div class="flex items-center space-x-3 mb-6">
+        <img src="/logo.svg" alt="PyGo MCP" class="w-12 h-12"/>
+        <h1 class="text-3xl font-bold">PyGo MCP</h1>
+      </div>
+      <h2 class="text-2xl md:text-3xl font-bold mb-4">
+        Model Context Protocol Server for PyGo Framework
+      </h2>
+      <p class="text-lg text-blue-200 mb-8 max-w-2xl">
+        Gives AI assistants (Claude, Cursor, Windsurf) awareness of PyGo —
+        modules, types, code generation, and registry operations.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="https://github.com/pygo-labs/pygo-mcp"
+           class="bg-white text-blue-700 px-6 py-3 rounded-lg font-medium hover:bg-blue-50 transition">
+          GitHub →
+        </a>
+        <a href="https://pypi.org/project/pygo-mcp"
+           class="border border-blue-300 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-800 transition">
+          PyPI →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Tools -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <h3 class="text-2xl font-bold text-gray-900 mb-8">MCP Tools</h3>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition">
+          <h4 class="font-bold text-blue-600 mb-2">pygo_status</h4>
+          <p class="text-gray-600 text-sm">Check framework version, installed modules, and environment status.</p>
+        </div>
+        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition">
+          <h4 class="font-bold text-blue-600 mb-2">pygo_modules</h4>
+          <p class="text-gray-600 text-sm">List, search, and install modules from the PyGo registry.</p>
+        </div>
+        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition">
+          <h4 class="font-bold text-blue-600 mb-2">pygo_generate</h4>
+          <p class="text-gray-600 text-sm">Generate Python + Go code from .pgo schema definitions.</p>
+        </div>
+        <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition">
+          <h4 class="font-bold text-blue-600 mb-2">pygo_help</h4>
+          <p class="text-gray-600 text-sm">Get documentation and examples for PyGo concepts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Installation -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4 max-w-3xl">
+      <h3 class="text-2xl font-bold text-gray-900 mb-6">Installation</h3>
+      <pre class="bg-gray-900 text-green-400 p-4 rounded-lg text-sm mb-6 overflow-x-auto">
+pip install pygo-mcp
+      </pre>
+      <p class="text-gray-600">Add to <code class="bg-gray-200 px-1 rounded">claude_desktop_config.json</code>:</p>
+      <pre class="bg-gray-900 text-gray-300 p-4 rounded-lg text-sm overflow-x-auto mt-4">
+{
+  "mcpServers": {
+    "pygo": {
+      "command": "pygo-mcp"
+    }
+  }
+}
+      </pre>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-400 py-8">
+    <div class="container mx-auto px-4 text-center text-sm">
+      <p>© 2026 PyGo Labs — Open source under MIT</p>
+    </div>
+  </footer>
+</body>
+</html>
